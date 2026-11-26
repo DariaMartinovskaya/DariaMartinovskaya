@@ -74,6 +74,8 @@
 [![Codewars](https://img.shields.io/badge/Codewars-grey?style=for-the-badge&logo=Codewars&logoColor=appveyor)](https://www.codewars.com/users/DariaMartinovskaya)
 
 ### I am currently learning
+[![JavaScript](https://img.shields.io/badge/JavaScript-grey?style=for-the-badge&logo=JavaScript&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Python)
+[![Plawright](https://img.shields.io/badge/Playwright-grey?style=for-the-badge&logo=Playwright&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Python)
 [![Python](https://img.shields.io/badge/Python-grey?style=for-the-badge&logo=PYTHON&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Python)
 [![Pycharm](https://img.shields.io/badge/Pycharm-grey?style=for-the-badge&logo=PYCHARM&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Python)
 [![Automation](https://img.shields.io/badge/Automation-grey?style=for-the-badge&logo=AUTOMATION&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Python)
