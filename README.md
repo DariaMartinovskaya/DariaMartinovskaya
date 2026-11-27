@@ -49,8 +49,12 @@
 ![Mentoring](https://img.shields.io/badge/Mentoring-grey?style=for-the-badge&logo=Mentoring&logoColor=appveyor)
 
 ![Visual_Studio_Code](https://img.shields.io/badge/Visual_Studio_Code-grey?style=for-the-badge&logo=VISUALSTUDIOCODE&logoColor=appveyor)
+[![Selenium](https://img.shields.io/badge/Selenium-grey?style=for-the-badge&logo=SELENIUM&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Selenium_autotests_practice)
+[![Python](https://img.shields.io/badge/Python-grey?style=for-the-badge&logo=PYTHON&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Python)
+[![Pycharm](https://img.shields.io/badge/Pycharm-grey?style=for-the-badge&logo=PYCHARM&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Python)
+[![Codewars](https://img.shields.io/badge/Codewars-grey?style=for-the-badge&logo=Codewars&logoColor=appveyor)](https://www.codewars.com/users/DariaMartinovskaya)
+
 ![InternetOfThings](https://img.shields.io/badge/Internet_Of_Things-grey?style=for-the-badge&logo=Internet_Of_Things&logoColor=appveyor)
-![PyCharm_CE](https://img.shields.io/badge/PyCharm_CE-grey?style=for-the-badge&logo=PyCharmCE&logoColor=appveyor)
 ![Big_Data](https://img.shields.io/badge/Big_data-grey?style=for-the-badge&logo=Big_data&logoColor=appveyor)
 ![MongoDB](https://img.shields.io/badge/MongoDB-grey?style=for-the-badge&logo=MongoDB&logoColor=appveyor)
 [![HighPerformanceComputing](https://img.shields.io/badge/High_performance_computing-grey?style=for-the-badge&logo=HighPerformanceComputing&logoColor=appveyor)](https://github.com/DariaMartinovskaya/HPC)
@@ -71,10 +75,6 @@
 ![CupCarbon](https://img.shields.io/badge/Cup_Carbon-grey?style=for-the-badge&logo=CupCarbon&logoColor=appveyor)
 [![DataScience](https://img.shields.io/badge/Data_Science-grey?style=for-the-badge&logo=Data_Science&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Data_Science)
 [![KNIME](https://img.shields.io/badge/KNIME-grey?style=for-the-badge&logo=KNIME&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Data_Science)
-[![Codewars](https://img.shields.io/badge/Codewars-grey?style=for-the-badge&logo=Codewars&logoColor=appveyor)](https://www.codewars.com/users/DariaMartinovskaya)
-[![Selenium](https://img.shields.io/badge/Selenium-grey?style=for-the-badge&logo=SELENIUM&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Selenium_autotests_practice)
-[![Python](https://img.shields.io/badge/Python-grey?style=for-the-badge&logo=PYTHON&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Python)
-[![Pycharm](https://img.shields.io/badge/Pycharm-grey?style=for-the-badge&logo=PYCHARM&logoColor=appveyor)](https://github.com/DariaMartinovskaya/Python)
 
 ### I am currently learning
 [![JavaScript](https://img.shields.io/badge/JavaScript-grey?style=for-the-badge&logo=JavaScript&logoColor=appveyor)](https://github.com/DariaMartinovskaya/JavaScript_Playwright_Course)
